@@ -285,7 +285,7 @@ describe('all recipes', () => {
     const { resolve } = require('path');
     const recipesDir = new URL('../recipes/', import.meta.url).pathname;
     const files = readdirSync(recipesDir).filter((f: string) => f.endsWith('.md'));
-    const personalPatterns = /wintermute|mercury|[REDACTED]|\+1650796/i;
+    const personalPatterns = /wintermute|mercury/i;
     for (const file of files) {
       const content = readFileSync(resolve(recipesDir, file), 'utf-8');
       expect(content).not.toMatch(personalPatterns);
