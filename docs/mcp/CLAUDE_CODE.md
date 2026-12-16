@@ -19,7 +19,7 @@ tunnel, no token needed. Works with both PGLite and Supabase engines.
 ## Option 2: Remote (access from any machine)
 
 If you have GBrain running on a server with a public tunnel (see
-[ngrok-tunnel recipe](../../recipes/ngrok-tunnel.md)):
+[ngrok-tunnel recipe](https://github.com/starlink-awaken/omostation/blob/main/recipes/ngrok-tunnel.md)):
 
 ```bash
 claude mcp add gbrain -t http \

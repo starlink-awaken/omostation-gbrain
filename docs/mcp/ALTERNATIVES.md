@@ -29,7 +29,7 @@ gbrain serve --http --port 8787
 ngrok http 8787 --url your-brain.ngrok.app
 ```
 
-See the [ngrok-tunnel recipe](../../recipes/ngrok-tunnel.md) for full setup
+See the [ngrok-tunnel recipe](https://github.com/starlink-awaken/omostation/blob/main/recipes/ngrok-tunnel.md) for full setup
 including auth token configuration and fixed domain setup.
 
 ## Tailscale Funnel
@@ -71,4 +71,4 @@ Both run Bun natively. No bundling, no Deno, no cold start, no timeout limits.
 **Note:** `gbrain serve --http` is the built-in HTTP transport (v0.22.7+). Bearer auth
 against the `access_tokens` table, default-deny CORS, two-bucket rate limit, body cap,
 per-request audit log. Postgres-only by design (PGLite is local-only). See
-[DEPLOY.md](DEPLOY.md) and [SECURITY.md](../../SECURITY.md) for env vars and tunables.
+[DEPLOY.md](DEPLOY.md) and [SECURITY.md](https://github.com/starlink-awaken/omostation/blob/main/SECURITY.md) for env vars and tunables.

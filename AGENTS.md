@@ -10,7 +10,7 @@ status: active
 # AGENTS.md — GBrain
 
     > Scope: project-local developer guide for `gbrain`.
-    > Workspace rules live in [`../../AGENTS.md`](../../AGENTS.md); project metadata lives in [`../../../docs/project-registry.yaml`](../../../docs/project-registry.yaml).
+    > Workspace rules live in [`../../AGENTS.md`](https://github.com/starlink-awaken/omostation/blob/main/AGENTS.md); project metadata lives in [`../../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/../docs/project-registry.yaml).
 
     ## Role
 
@@ -61,7 +61,7 @@ bun run ci:local
     - Agent installation: [`INSTALL_FOR_AGENTS.md`](INSTALL_FOR_AGENTS.md)
     - Resolver contract: [`skills/RESOLVER.md`](skills/RESOLVER.md)
     - LLM context index: [`llms.txt`](llms.txt)
-    - Workspace architecture: [`../../../ARCHITECTURE.md`](../../../ARCHITECTURE.md)
-    - Layer index: [`../../../LAYER-INDEX.md`](../../../LAYER-INDEX.md)
-    - Project metadata: [`../../../docs/project-registry.yaml`](../../../docs/project-registry.yaml)
-    - Runtime state: [`../../../.omo/state/system.yaml`](../../../.omo/state/system.yaml)（运行态文件，未入库；按需用 `bin/gac/materialize-system-state.py` 物化）
+    - Workspace architecture: [`../../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/../ARCHITECTURE.md)
+    - Layer index: [`../../../LAYER-INDEX.md`](https://github.com/starlink-awaken/omostation/blob/main/../LAYER-INDEX.md)
+    - Project metadata: [`../../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/../docs/project-registry.yaml)
+    - Runtime state: [`../../../.omo/state/system.yaml`](https://github.com/starlink-awaken/omostation/blob/main/../.omo/state/system.yaml)（运行态文件，未入库；按需用 `bin/gac/materialize-system-state.py` 物化）

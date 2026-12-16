@@ -13,7 +13,7 @@ last-reviewed: 2026-09-18
 > Pre-v0.26 legacy bearer tokens still work — `verifyAccessToken` falls back
 > to the `access_tokens` table and grandfathers tokens to `read+write+admin`.
 > Postgres-only for the legacy fallback (the `access_tokens` table is Postgres-only);
-> OAuth tables work on both PGLite and Postgres. See [SECURITY.md](../../SECURITY.md)
+> OAuth tables work on both PGLite and Postgres. See [SECURITY.md](https://github.com/starlink-awaken/omostation/blob/main/SECURITY.md)
 > for env vars and tunable defaults.
 
 Access your brain from any device, any AI client. GBrain ships two transports:
@@ -200,7 +200,7 @@ grandfather to `read+write+admin` scopes on the HTTP server.
 
 ### 1. Set up the tunnel
 
-See the [ngrok-tunnel recipe](../../recipes/ngrok-tunnel.md) for full setup.
+See the [ngrok-tunnel recipe](https://github.com/starlink-awaken/omostation/blob/main/recipes/ngrok-tunnel.md) for full setup.
 Quick version:
 
 ```bash
@@ -286,6 +286,6 @@ Remote servers must be added via Settings > Integrations, NOT
 
 **Note:** `gbrain serve --http` shipped in v0.26.0 with OAuth 2.1 + admin
 dashboard baked into the binary. The custom HTTP wrapper pattern (see
-[voice recipe](../../recipes/twilio-voice-brain.md)) is still supported for
+[voice recipe](https://github.com/starlink-awaken/omostation/blob/main/recipes/twilio-voice-brain.md)) is still supported for
 teams that need bespoke middleware, but for most remote deployments the
 built-in server is the recommended path.

@@ -26,4 +26,4 @@ last-reviewed: 2026-09-18
 
 - Developer rules: [`../AGENTS.md`](../AGENTS.md)
 - AI session context: [`../CLAUDE.md`](../CLAUDE.md)
-- Workspace architecture: [`../../../../ARCHITECTURE.md`](../../../../ARCHITECTURE.md)
+- Workspace architecture: [`../../../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/../../ARCHITECTURE.md)

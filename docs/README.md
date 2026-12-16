@@ -16,7 +16,7 @@ This directory collects project-level documentation for **gbrain**.
 ## Document Map
 
 - [`../README.md`](../README.md) — Project overview and quick start
-- [`ARCHITECTURE.md`](ARCHITECTURE.md) — Architecture overview
+- [`ARCHITECTURE.md`](../ARCHITECTURE.md)) — Architecture overview
 - [`API.md`](API.md) — API / command-line / usage reference
 - [`../BOUNDARY.md`](../BOUNDARY.md) — Boundaries and interfaces
 - [`../CALLCHAIN.md`](../CALLCHAIN.md) — Call chains and interaction flows
@@ -39,9 +39,9 @@ This directory collects project-level documentation for **gbrain**.
 
 ## Workspace Context
 
-- Workspace architecture: [`../../../../ARCHITECTURE.md`](../../../../ARCHITECTURE.md)
-- Project metadata SSOT: [`../../../../docs/project-registry.yaml`](../../../../docs/project-registry.yaml)
-- Layer placement: [`../../../../LAYER-INDEX.md`](../../../../LAYER-INDEX.md)
+- Workspace architecture: [`../../../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/../../ARCHITECTURE.md)
+- Project metadata SSOT: [`../../../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/../../docs/project-registry.yaml)
+- Layer placement: [`../../../../LAYER-INDEX.md`](https://github.com/starlink-awaken/omostation/blob/main/../../LAYER-INDEX.md)
 
 ## SSOT Rules
 

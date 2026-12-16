@@ -21,7 +21,7 @@ Perplexity Computer supports remote MCP servers with bearer token authentication
 4. Save
 
 Replace `YOUR-DOMAIN` with your ngrok domain (see
-[ngrok-tunnel recipe](../../recipes/ngrok-tunnel.md) for setup).
+[ngrok-tunnel recipe](https://github.com/starlink-awaken/omostation/blob/main/recipes/ngrok-tunnel.md) for setup).
 
 ## Verify
 

@@ -9,7 +9,7 @@ status: active
 
 # gbrain Architecture
 
-> Architecture overview for **gbrain**. For the full workspace architecture, see [`../../../../ARCHITECTURE.md`](../../../../ARCHITECTURE.md).
+> Architecture overview for **gbrain**. For the full workspace architecture, see [`../../../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/../../ARCHITECTURE.md).
 
 ## Responsibilities
 
