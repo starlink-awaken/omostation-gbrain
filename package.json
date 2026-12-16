@@ -94,7 +94,7 @@
     "@electric-sql/pglite-pgvector": "0.0.14",
     "@jsquash/avif": "^2.1.1",
     "@jsquash/png": "^3.1.1",
-    "@modelcontextprotocol/sdk": "1.29.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "ai": "^6.0.168",
     "chokidar": "^4.0.3",
     "cookie-parser": "^1.4.7",
