@@ -16,7 +16,7 @@ This directory collects project-level documentation for **gbrain**.
 ## Document Map
 
 - [`../README.md`](../README.md) — Project overview and quick start
-- [`ARCHITECTURE.md`](../ARCHITECTURE.md)) — Architecture overview
+- [`ARCHITECTURE.md`](../ARCHITECTURE.md) — Architecture overview
 - [`API.md`](API.md) — API / command-line / usage reference
 - [`../BOUNDARY.md`](../BOUNDARY.md) — Boundaries and interfaces
 - [`../CALLCHAIN.md`](../CALLCHAIN.md) — Call chains and interaction flows
