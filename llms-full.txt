@@ -22,25 +22,25 @@ status: active
 
 # AGENTS.md — GBrain
 
-    > Scope: project-local developer guide for `gbrain`.
-    > Workspace rules live in [`../../AGENTS.md`](../../AGENTS.md); project metadata lives in [`../../../docs/project-registry.yaml`](../../../docs/project-registry.yaml).
+> Scope: project-local developer guide for `gbrain`.
+> Workspace rules live in [`../../AGENTS.md`](https://github.com/starlink-awaken/omostation/blob/main/AGENTS.md); project metadata lives in [`../../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/../docs/project-registry.yaml).
 
-    ## Role
+## Role
 
-    - Layer: L2
-    - Stack: TypeScript / Bun
-    - Responsibility: TypeScript 知识数据库与 brain runtime
+- Layer: L2
+- Stack: TypeScript / Bun
+- Responsibility: TypeScript 知识数据库与 brain runtime
 
-    Do not copy volatile facts such as test counts, tool counts, service counts, ports, or current health into this file.
+Do not copy volatile facts such as test counts, tool counts, service counts, ports, or current health into this file.
 
-    ## Before Editing
+## Before Editing
 
-    1. Read this file and [`CLAUDE.md`](CLAUDE.md) when it exists.
-    2. Check `git status --short` inside this project and at the workspace root.
-    3. Read the specific source or tests you are about to change.
-    4. Prefer project-local commands and targeted tests.
+1. Read this file and [`CLAUDE.md`](CLAUDE.md) when it exists.
+2. Check `git status --short` inside this project and at the workspace root.
+3. Read the specific source or tests you are about to change.
+4. Prefer project-local commands and targeted tests.
 
-    ## Commands
+## Commands
 
     ```bash
     bun install
@@ -49,35 +49,35 @@ bun run verify
 bun run ci:local
     ```
 
-    ## Key Files
+## Key Files
 
-    - `src/core/`
+- `src/core/`
 - `src/commands/`
 - `src/mcp/`
 - `test/`
 - `docs/`
 
-    ## Gotchas
+## Gotchas
 
-    - Trust boundary（信任边界）是核心：远程 MCP 调用不能获得本地 CLI 权限。
+- Trust boundary（信任边界）是核心：远程 MCP 调用不能获得本地 CLI 权限。
 - `测试输出不要通过 tail/head 截断，失败信息必须完整保留。`
 - `版本与发布规则以项目自身 VERSION/package/CHANGELOG 机制为准。`
 
-    ## Verification
+## Verification
 
-    - Documentation-only changes: run `uv run --with "pyyaml" python "../../../bin/ssot/doc-ssot-lint.py" --json` from this project or from the workspace root.
-    - Code changes: run the narrowest relevant project test first, then broaden if shared contracts changed.
-    - Cross-layer behavior: verify the caller and the callee, not just the touched module.
+- Documentation-only changes: run `uv run --with "pyyaml" python "../../../bin/ssot/doc-ssot-lint.py" --json` from this project or from the workspace root.
+- Code changes: run the narrowest relevant project test first, then broaden if shared contracts changed.
+- Cross-layer behavior: verify the caller and the callee, not just the touched module.
 
-    ## SSOT Pointers
+## SSOT Pointers
 
-    - Agent installation: [`INSTALL_FOR_AGENTS.md`](INSTALL_FOR_AGENTS.md)
-    - Resolver contract: [`skills/RESOLVER.md`](skills/RESOLVER.md)
-    - LLM context index: [`llms.txt`](llms.txt)
-    - Workspace architecture: [`../../../ARCHITECTURE.md`](../../../ARCHITECTURE.md)
-    - Layer index: [`../../../LAYER-INDEX.md`](../../../LAYER-INDEX.md)
-    - Project metadata: [`../../../docs/project-registry.yaml`](../../../docs/project-registry.yaml)
-    - Runtime state: [`../../../.omo/state/system.yaml`](../../../.omo/state/system.yaml)（运行态文件，未入库；按需用 `bin/gac/materialize-system-state.py` 物化）
+- Agent installation: [`INSTALL_FOR_AGENTS.md`](INSTALL_FOR_AGENTS.md)
+- Resolver contract: [`skills/RESOLVER.md`](skills/RESOLVER.md)
+- LLM context index: [`llms.txt`](llms.txt)
+- Workspace architecture: [`../../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/../ARCHITECTURE.md)
+- Layer index: [`../../../LAYER-INDEX.md`](https://github.com/starlink-awaken/omostation/blob/main/../LAYER-INDEX.md)
+- Project metadata: [`../../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/../docs/project-registry.yaml)
+- Runtime state: [`../../../.omo/state/system.yaml`](https://github.com/starlink-awaken/omostation/blob/main/../.omo/state/system.yaml)（运行态文件，未入库；按需用 `bin/gac/materialize-system-state.py` 物化）
 
 ---
 
@@ -96,23 +96,23 @@ status: active
 
 # CLAUDE.md — GBrain AI Context
 
-    > Session loader for AI work inside `gbrain`.
-    > Keep durable engineering rules in [`AGENTS.md`](AGENTS.md) and volatile facts in SSOT files.
+> Session loader for AI work inside `gbrain`.
+> Keep durable engineering rules in [`AGENTS.md`](AGENTS.md) and volatile facts in SSOT files.
 
-    ## Load First
+## Load First
 
-    1. [`AGENTS.md`](AGENTS.md)
-    2. [`README.md`](README.md) when present
-    3. The source files and tests directly related to the task
-    4. Workspace context in [`../../../CLAUDE.md`](../../../CLAUDE.md) when the task crosses project boundaries
+1. [`AGENTS.md`](AGENTS.md)
+2. [`README.md`](README.md) when present
+3. The source files and tests directly related to the task
+4. Workspace context in [`../../../CLAUDE.md`](https://github.com/starlink-awaken/omostation/blob/main/../CLAUDE.md) when the task crosses project boundaries
 
-    ## Project Role
+## Project Role
 
-    - Layer: L2
-    - Responsibility: TypeScript 知识数据库与 brain runtime
-    - Stack: TypeScript / Bun
+- Layer: L2
+- Responsibility: TypeScript 知识数据库与 brain runtime
+- Stack: TypeScript / Bun
 
-    ## Commands
+## Commands
 
     ```bash
     bun install
@@ -121,25 +121,25 @@ bun run verify
 bun run ci:local
     ```
 
-    ## Safe Editing Rules
+## Safe Editing Rules
 
-    - 信任边界是核心：远程 MCP 调用不能获得本地 CLI 权限。
+- 信任边界是核心：远程 MCP 调用不能获得本地 CLI 权限。
 - 跑测试用 `bun run test`（`scripts/run-unit-parallel.sh`，N 个分片各一个进程），**不要**裸跑 `bun test`。本仓用例不隔离跨文件全局态（`globalThis.fetch`、gateway/transport 单例），单进程跑全量会造出上百个假失败；`*.serial.test.ts` 也必须走分片后的串行段。
 - `测试输出不要通过 tail/head 截断，失败信息必须完整保留。`
 - `版本与发布规则以项目自身 VERSION/package/CHANGELOG 机制为准。`
 
-    - Do not commit, push, reset, or bump submodule pointers unless the user explicitly asks.
-    - Preserve unrelated dirty changes in this repository.
-    - Keep Markdown pointed at SSOT files instead of copying generated facts.
+- Do not commit, push, reset, or bump submodule pointers unless the user explicitly asks.
+- Preserve unrelated dirty changes in this repository.
+- Keep Markdown pointed at SSOT files instead of copying generated facts.
 
-    ## Closeout
+## Closeout
 
     ```bash
     git status --short
     uv run --with "pyyaml" python "../../../bin/ssot/doc-ssot-lint.py" --json
     ```
 
-    Report the checks you actually ran and any pre-existing dirty state that remains.
+Report the checks you actually ran and any pre-existing dirty state that remains.
 
 ---
 
@@ -2251,12 +2251,12 @@ fixed. You wake up and the brain is smarter than when you went to sleep.
 
 | Frequency | Job | Brain Interaction | Recipe |
 |-----------|-----|-------------------|--------|
-| Every 30 min | Email monitoring | Search sender, update people pages | [email-to-brain](../../recipes/email-to-brain.md) |
-| Every 30 min | X/Twitter collection | Create/update media pages, entity extraction | [x-to-brain](../../recipes/x-to-brain.md) |
-| 3x/day (weekdays) | Meeting sync | Full ingestion + attendee propagation | [meeting-sync](../../recipes/meeting-sync.md) |
-| Weekly | Calendar sync | Daily files + attendee enrichment | [calendar-to-brain](../../recipes/calendar-to-brain.md) |
-| Daily AM | Morning briefing | Search calendar attendees, deal status, active threads | [briefing skill](../../skills/briefing/SKILL.md) |
-| Weekly | Brain maintenance | `gbrain doctor`, embed stale, orphan detection | [maintain skill](../../skills/maintain/SKILL.md) |
+| Every 30 min | Email monitoring | Search sender, update people pages | [email-to-brain](https://github.com/starlink-awaken/omostation/blob/main/recipes/email-to-brain.md) |
+| Every 30 min | X/Twitter collection | Create/update media pages, entity extraction | [x-to-brain](https://github.com/starlink-awaken/omostation/blob/main/recipes/x-to-brain.md) |
+| 3x/day (weekdays) | Meeting sync | Full ingestion + attendee propagation | [meeting-sync](https://github.com/starlink-awaken/omostation/blob/main/recipes/meeting-sync.md) |
+| Weekly | Calendar sync | Daily files + attendee enrichment | [calendar-to-brain](https://github.com/starlink-awaken/omostation/blob/main/recipes/calendar-to-brain.md) |
+| Daily AM | Morning briefing | Search calendar attendees, deal status, active threads | [briefing skill](https://github.com/starlink-awaken/omostation/blob/main/skills/briefing/SKILL.md) |
+| Weekly | Brain maintenance | `gbrain doctor`, embed stale, orphan detection | [maintain skill](https://github.com/starlink-awaken/omostation/blob/main/skills/maintain/SKILL.md) |
 | Nightly | Dream cycle | Entity sweep, enrich thin spots, fix citations | See below |
 
 ## Implementation: Setting Up Cron Jobs
@@ -2971,7 +2971,7 @@ last-reviewed: 2026-09-18
 > Pre-v0.26 legacy bearer tokens still work — `verifyAccessToken` falls back
 > to the `access_tokens` table and grandfathers tokens to `read+write+admin`.
 > Postgres-only for the legacy fallback (the `access_tokens` table is Postgres-only);
-> OAuth tables work on both PGLite and Postgres. See [SECURITY.md](../../SECURITY.md)
+> OAuth tables work on both PGLite and Postgres. See [SECURITY.md](https://github.com/starlink-awaken/omostation/blob/main/SECURITY.md)
 > for env vars and tunable defaults.
 
 Access your brain from any device, any AI client. GBrain ships two transports:
@@ -3158,7 +3158,7 @@ grandfather to `read+write+admin` scopes on the HTTP server.
 
 ### 1. Set up the tunnel
 
-See the [ngrok-tunnel recipe](../../recipes/ngrok-tunnel.md) for full setup.
+See the [ngrok-tunnel recipe](https://github.com/starlink-awaken/omostation/blob/main/recipes/ngrok-tunnel.md) for full setup.
 Quick version:
 
 ```bash
@@ -3244,7 +3244,7 @@ Remote servers must be added via Settings > Integrations, NOT
 
 **Note:** `gbrain serve --http` shipped in v0.26.0 with OAuth 2.1 + admin
 dashboard baked into the binary. The custom HTTP wrapper pattern (see
-[voice recipe](../../recipes/twilio-voice-brain.md)) is still supported for
+[voice recipe](https://github.com/starlink-awaken/omostation/blob/main/recipes/twilio-voice-brain.md)) is still supported for
 teams that need bespoke middleware, but for most remote deployments the
 built-in server is the recommended path.
 
