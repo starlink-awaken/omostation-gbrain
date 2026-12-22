@@ -21,6 +21,21 @@ import {
 } from '../src/core/search/embedding-column.ts';
 import type { PageInput, ChunkInput } from '../src/core/types.ts';
 
+import { configureGateway, resetGateway } from '../src/core/ai/gateway.ts';
+
+// Pin gateway to 1536d so vector schema matches the 1536-dim vectors below,
+// hermetic against cross-file gateway singleton state (default is 1280).
+beforeAll(() => {
+  resetGateway();
+  configureGateway({
+    embedding_model: 'openai:text-embedding-3-large',
+    embedding_dimensions: 1536,
+    env: { OPENAI_API_KEY: 'sk-fake' },
+  });
+});
+afterAll(() => {
+  resetGateway();
+});
 let engine: PGLiteEngine;
 let chunkId: number;
 let chunkId2: number;
