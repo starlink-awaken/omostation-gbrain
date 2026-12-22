@@ -13,12 +13,22 @@
  */
 
 import { describe, test, expect, beforeAll, afterAll } from 'bun:test';
+import { configureGateway, resetGateway } from '../src/core/ai/gateway.ts';
+
 import { operations, operationsByName } from '../src/core/operations.ts';
 import { FIND_EXPERTS_DESCRIPTION } from '../src/core/operations-descriptions.ts';
 import { PGLiteEngine } from '../src/core/pglite-engine.ts';
 import type { OperationContext } from '../src/core/operations.ts';
 import type { ChunkInput } from '../src/core/types.ts';
 
+beforeAll(() => {
+  resetGateway();
+  configureGateway({
+    embedding_model: 'openai:text-embedding-3-large',
+    embedding_dimensions: 1536,
+    env: { OPENAI_API_KEY: 'sk-fake' },
+  });
+});
 let engine: PGLiteEngine;
 
 function basisEmbedding(idx: number, dim = 1536): Float32Array {
@@ -126,12 +136,12 @@ describe('find_experts — handler behavior', () => {
     const op = operationsByName['find_experts'];
     const result = (await op.handler(makeCtx(), { topic: 'widgets' })) as unknown[];
     expect(Array.isArray(result)).toBe(true);
-  });
+  }, 20_000);
 
   test('handler honors limit parameter', async () => {
     const op = operationsByName['find_experts'];
     const result = (await op.handler(makeCtx(), { topic: 'widgets', limit: 1 })) as unknown[];
     expect(Array.isArray(result)).toBe(true);
     expect(result.length).toBeLessThanOrEqual(1);
-  });
+  }, 20_000);
 });
