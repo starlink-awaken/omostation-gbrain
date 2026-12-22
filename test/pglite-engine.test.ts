@@ -5,10 +5,25 @@
  */
 
 import { describe, test, expect, beforeAll, afterAll, beforeEach } from 'bun:test';
+import { configureGateway, resetGateway } from '../src/core/ai/gateway.ts';
 import { PGLiteEngine } from '../src/core/pglite-engine.ts';
 import type { BrainEngine } from '../src/core/engine.ts';
 import type { PageInput, ChunkInput } from '../src/core/types.ts';
 
+
+// Pin gateway to 1536d so vector schema matches 1536-dim test vectors hermetically
+// (must not rely on leaked gateway config from preceding test files).
+beforeAll(() => {
+  resetGateway();
+  configureGateway({
+    embedding_model: 'openai:text-embedding-3-large',
+    embedding_dimensions: 1536,
+    env: { OPENAI_API_KEY: 'sk-fake' },
+  });
+});
+afterAll(() => {
+  resetGateway();
+});
 let engine: PGLiteEngine;
 
 beforeAll(async () => {
