@@ -108,7 +108,7 @@
     "js-yaml": "^5.6.1",
     "marked": "^18.0.0",
     "openai": "^7.43.0",
-    "pgvector": "^0.2.0",
+    "pgvector": "^0.3.1",
     "postgres": "^3.4.0",
     "tree-sitter-wasms": "0.1.13",
     "web-tree-sitter": "0.22.6",
