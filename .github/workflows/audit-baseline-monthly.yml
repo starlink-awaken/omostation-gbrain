@@ -14,7 +14,7 @@ jobs:
     name: audit-baseline (R50 + E1 P0 跨仓债)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install Bun
         uses: oven-sh/setup-bun@v2
