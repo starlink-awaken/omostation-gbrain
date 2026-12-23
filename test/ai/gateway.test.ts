@@ -410,7 +410,7 @@ describe('embedding response integrity', () => {
         env: { OPENAI_API_KEY: 'openai-fake' },
       });
 
-      await expect(embed(['first', 'second'])).rejects.toThrow('1 embedding(s) for 2 input(s)');
+      await expect(embed(['first', 'second'])).rejects.toThrow(/Expected 2 embeddings, but received 1|1 embedding\(s\) for 2 input\(s\)/);
     } finally {
       globalThis.fetch = originalFetch;
     }
